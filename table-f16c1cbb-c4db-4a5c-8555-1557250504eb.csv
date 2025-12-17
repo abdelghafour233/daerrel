@@ -1,0 +1,4 @@
+﻿الخطوة,الشرح
+1. أنشئ Repository جديد,على GitHub → اسمه مثلاً: my-ecom-store
+2. اسحب الملفات,افتح المجلد ecom-ma-gh → حدد كل الملفات → اسحبها إلى Repository عبر زر Add file → Upload files
+3. فعّل GitHub Pages,• Settings → Pages →<br>• Source: اختر Deploy from a branch<br>• Branch: main أو master → حفظ<br>• بعد دقيقة، ستحصل على رابط مثل: https://your-username.github.io/my-ecom-store
